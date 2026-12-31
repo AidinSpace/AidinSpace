@@ -12,6 +12,8 @@
 
 ## 🗺️ Interactive Roadmaps
 
+[![Star the roadmap](https://img.shields.io/github/stars/AidinSpace/aidinspace.github.io?style=for-the-badge&logo=github&label=Star%20the%20roadmap&color=fbbf24)](https://github.com/AidinSpace/aidinspace.github.io)
+
 Click the card to open the dashboard. Every stage expands into topics, and each topic shows what to learn, a real-world example and a project to build. Your progress is saved as you go.
 
 <a href="https://aidinspace.github.io/">
@@ -46,4 +48,4 @@ Click the card to open the dashboard. Every stage expands into topics, and each 
 
 ---
 
-⭐ If these roadmaps help you, follow along on [Instagram](https://www.instagram.com/codeit_with_aidinspace/) for one simple, visual explainer per level.
+⭐ If these roadmaps help you, [star the roadmap repo](https://github.com/AidinSpace/aidinspace.github.io) and follow along on [Instagram](https://www.instagram.com/codeit_with_aidinspace/) for one simple, visual explainer per level.
