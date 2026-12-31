@@ -1,6 +1,6 @@
 # Hi, I'm AidinSpace 👋
 
-**Software engineer with 10 years of experience. I make AI and tech simple.**
+**Software engineer with 13 years of experience. I make AI and tech simple.**
 *AIDIN = AI · Innovation · Distinct · Ideal · Narrative*
 
 [![Instagram](https://img.shields.io/badge/Instagram-codeit__with__aidinspace-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/codeit_with_aidinspace/)
